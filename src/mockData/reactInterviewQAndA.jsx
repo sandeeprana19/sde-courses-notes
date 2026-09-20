@@ -576,6 +576,129 @@ const reactInterviewQnAs = [
           </div>
         ),
       },
+      {
+        id: "asked-in-tcs-13",
+        question: "Which react hooks are introduce in React 18 or 19?",
+        answer: (
+          <div className="flex flex-col gap-y-2">
+            <p>A. 💡 Quick Recall (15 sec)</p>
+            <p>
+              React 18 introduced react hooks like useId, useTransition,
+              useDeferredValue, useSyncExternalStore, and useInsertionEffect.
+              And, React 19 introduced react hooks like useActionState,
+              useOptimistic, useFormStatus, and the use API.
+            </p>
+          </div>
+        ),
+      },
+      {
+        id: "asked-in-tcs-14",
+        question: "Which react hooks are introduce in React 16?",
+        answer: (
+          <div className="flex flex-col gap-y-2">
+            <p>A. 💡 Quick Recall (15 sec)</p>
+            <p>
+              React 16, specifically in React 16.8 introduced react hooks like
+              useState, useEffect, useContext, useReducer, useMemo, useCallback,
+              useRef, useImperativeHandle, useLayoutEffect and useDebugValue.
+            </p>
+          </div>
+        ),
+      },
+      {
+        id: "asked-in-tcs-15",
+        question: "What is React Fiber?",
+        answer: (
+          <div className="flex flex-col gap-y-2">
+            <p>A. 💡 Quick Recall (15 sec)</p>
+            <p>
+              React Fiber is React's internal reconciliation architecture
+              introduced in React 16. It breaks rendering work into small units
+              called fibers, allowing React to pause, prioritize, and resume
+              rendering work when necessary, which improves responsiveness.
+            </p>
+          </div>
+        ),
+      },
+      {
+        id: "asked-in-tcs-16",
+        question:
+          "If we create a react app by a vite so is there are any limitation of react app due to which next.js and vue.js came up?",
+        answer: (
+          <div className="flex flex-col gap-y-2">
+            <p>A. 💡 Quick Recall (15 sec)</p>
+            <p>
+              Yeah, there are some limitations when creating a React app with
+              Vite. React mainly focuses on building the UI and doesn't provide
+              some application-level features out of the box, such as routing,
+              server-side rendering, static generation, and backend
+              capabilities. As a developer, I need additional libraries or
+              solutions for these requirements. This is where Next.js helps by
+              providing a full React framework with many of these features built
+              in.
+            </p>
+            <p>
+              However, Vue.js is a separate alternative framework, not a
+              solution to React's limitations.
+            </p>
+          </div>
+        ),
+      },
+      {
+        id: "asked-in-tcs-17",
+        question:
+          "Redux is synchronous process or asynchronous process? If It is synchronous then how to make it asynchronous?",
+        answer: (
+          <div className="flex flex-col gap-y-2">
+            <p>A. 💡 Quick Recall (15 sec)</p>
+            <p>
+              Yes, Redux itself is synchronous. When I dispatch an action it
+              goes through middleware and reducers, and the store is updated
+              synchronously. To handle asynchronous operations like API calls, I
+              use middleware such as Redux Thunk which allows me to dispatch a
+              function instead of a plain action object, perform the async
+              operation, and then dispatch normal actions such as loading,
+              success, or failure.
+            </p>
+          </div>
+        ),
+      },
+      {
+        id: "asked-in-tcs-18",
+        question:
+          "Let consider I had a large react application meaning where trillion or billion of data are coming then in this huge kind of application how will I manage a state and don't tell me that I'll put everything in Redux. How will you writing the script and what will be your approach?",
+        answer: (
+          <div className="flex flex-col gap-y-2">
+            <p>A. 💡 Quick Recall (15 sec)</p>
+            <p>
+              For a large React application, I wouldn't put all state into
+              Redux. I'd categorize state into local UI state, shared client
+              state, server state, and URL state. I'd keep local state close to
+              the component, use Context or a lightweight state library for
+              appropriate shared state, and use a server-state library like
+              TanStack Query for API data, caching, pagination, and
+              synchronization. I'd also use pagination or virtualization so I
+              never try to load billions of records into the browser at once.
+            </p>
+          </div>
+        ),
+      },
+      {
+        id: "asked-in-tcs-19",
+        question: "What is the purpose of using RTK query?",
+        answer: (
+          <div className="flex flex-col gap-y-2">
+            <p>A. 💡 Quick Recall (15 sec)</p>
+            <p>
+              RTK Query is a data-fetching and caching tool that comes with
+              Redux Toolkit. It's used to fetch, cache, update, and synchronize
+              server data without writing a lot of manual Redux code. It
+              automatically manages things like loading, error, caching,
+              refetching, and invalidating stale data.
+            </p>
+          </div>
+        ),
+      },
     ],
   },
   {

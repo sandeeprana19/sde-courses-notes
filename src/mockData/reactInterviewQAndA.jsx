@@ -632,13 +632,12 @@ const reactInterviewQnAs = [
               Vite. React mainly focuses on building the UI and doesn't provide
               some application-level features out of the box, such as routing,
               server-side rendering, static generation, and backend
-              capabilities. As a developer, I need additional libraries or
-              solutions for these requirements. This is where Next.js helps by
-              providing a full React framework with many of these features built
-              in.
+              capabilities. As a developer, I need additional libraries for
+              these requirements. So, this is where Next.js helps by providing a
+              full React framework with many of these features built in.
             </p>
             <p>
-              However, Vue.js is a separate alternative framework, not a
+              However, Vue.js is a separate alternative framework but not a
               solution to React's limitations.
             </p>
           </div>

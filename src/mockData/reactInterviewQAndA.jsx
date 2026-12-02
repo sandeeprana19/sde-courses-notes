@@ -629,9 +629,9 @@ const reactInterviewQnAs = [
             <p>A. 💡 Quick Recall (15 sec)</p>
             <p>
               Yeah, there are some limitations when creating a React app with
-              Vite. React mainly focuses on building the UI and doesn't provide
-              some application-level features out of the box, such as routing,
-              server-side rendering, static generation, and backend
+              Vite. React mainly focuses on building the UI and it doesn't
+              provide some application-level features out of the box, such as
+              routing, server-side rendering, static generation, and backend
               capabilities. As a developer, I need additional libraries for
               these requirements. So, this is where Next.js helps by providing a
               full React framework with many of these features built in.
@@ -651,13 +651,8 @@ const reactInterviewQnAs = [
           <div className="flex flex-col gap-y-2">
             <p>A. 💡 Quick Recall (15 sec)</p>
             <p>
-              Yes, Redux itself is synchronous. When I dispatch an action it
-              goes through middleware and reducers, and the store is updated
-              synchronously. To handle asynchronous operations like API calls, I
-              use middleware such as Redux Thunk which allows me to dispatch a
-              function instead of a plain action object, perform the async
-              operation, and then dispatch normal actions such as loading,
-              success, or failure.
+              Yes, Redux itself is synchronous so to handle asynchronous
+              operations like API calls, I can use middleware like Redux Thunk.
             </p>
           </div>
         ),

@@ -598,9 +598,9 @@ const reactInterviewQnAs = [
           <div className="flex flex-col gap-y-2">
             <p>A. 💡 Quick Recall (15 sec)</p>
             <p>
-              React 16, specifically in React 16.8 introduced react hooks like
-              useState, useEffect, useContext, useReducer, useMemo, useCallback,
-              useRef, useImperativeHandle, useLayoutEffect and useDebugValue.
+              React 16 introduced react hooks like useState, useEffect,
+              useContext, useReducer, useMemo, useCallback, useRef,
+              useImperativeHandle, useLayoutEffect and useDebugValue.
             </p>
           </div>
         ),

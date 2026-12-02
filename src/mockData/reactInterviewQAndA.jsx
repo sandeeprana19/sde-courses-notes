@@ -258,7 +258,7 @@ const reactInterviewQnAs = [
                 only be call whenever the state variable is updated.
               </li>
               <li>
-                And I always use useState hook on the top level of react
+                And I always use useEffect hook on the top level of react
                 functional component body so that I don't have lots of
                 inconsistency in the code because javascript is synchronous
                 single-threaded language so it will run the code line by line
@@ -266,10 +266,10 @@ const reactInterviewQnAs = [
                 inconsistency when it run the code.
               </li>
               <li>
-                I never use useState hook inside if/else block or for loop block
-                or nested function block inside react functional component as
-                they're perfectly valid code because javascript allows us to do
-                it but I don't have to do it because this can create
+                I never use useEffect hook inside if/else block or for loop
+                block or nested function block inside react functional component
+                as they're perfectly valid code because javascript allows us to
+                do it but I don't have to do it because this can create
                 inconsistency in the program. So it's like if I mesh up with
                 react then react will mesh up my codebase. So that's why I
                 always have to use react like how react tell us to use it as per
@@ -586,7 +586,7 @@ const reactInterviewQnAs = [
               React 18 introduced react hooks like useId, useTransition,
               useDeferredValue, useSyncExternalStore, and useInsertionEffect.
               And, React 19 introduced react hooks like useActionState,
-              useOptimistic, useFormStatus, and the use API.
+              useOptimistic and useFormStatus.
             </p>
           </div>
         ),
